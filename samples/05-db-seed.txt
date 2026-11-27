@@ -1,0 +1,6 @@
+[db-seed] Database and database user are ready.
+
+   INFO  Nothing to migrate.  
+
+[db-seed] The database already has 16 users, so no data was added.
+exit status 0

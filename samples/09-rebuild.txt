@@ -1,0 +1,266 @@
+[rebuild] Step 1 of 6: packages and app files
+[install] Checks passed (15813 MB disk, 3916 MB memory).
+[install] All packages are already installed.
+Synchronizing state of mysql.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable mysql
+[install] App files copied to /var/www/iqarchive.
+[install] OCR installed.
+[install] Done: packages and files are in place.
+[rebuild] Step 2 of 6: accounts and permissions
+[accounts] Created group 'iqarchive'.
+[accounts] Created user 'iqarchive'.
+[accounts] Done: permissions set and tested on /var/www/iqarchive.
+[rebuild] Step 3 of 6: configuration
+[config] Created /etc/iqarchive/iqarchive.conf.
+[config] Made a new APP_KEY.
+[config] Wrote /var/www/iqarchive/.env for http://192.168.56.101.
+
+   INFO  Discovering packages.  
+
+  inertiajs/inertia-laravel ................................................................................................................... DONE
+  laravel/socialite ........................................................................................................................... DONE
+  laravel/tinker .............................................................................................................................. DONE
+  nesbot/carbon ............................................................................................................................... DONE
+  nunomaduro/termwind ......................................................................................................................... DONE
+
+
+   INFO  Configuration cache cleared successfully.  
+
+[config] Done: configuration is ready.
+[rebuild] Step 4 of 6: database
+[db-seed] Database and database user are ready.
+
+   INFO  Preparing database.  
+
+  Creating migration table ............................................................................................................ 34.41ms DONE
+
+   INFO  Running migrations.  
+
+  0001_01_01_000000_create_users_table ............................................................................................... 118.61ms DONE
+  0001_01_01_000001_create_cache_table ................................................................................................ 97.00ms DONE
+  0001_01_01_000002_create_jobs_table ................................................................................................ 167.28ms DONE
+  2026_09_20_000001_create_colleges_table ............................................................................................. 48.91ms DONE
+  2026_09_20_000002_create_programs_table ............................................................................................ 143.19ms DONE
+  2026_09_20_000003_add_iqarchive_fields_to_users_table .............................................................................. 524.42ms DONE
+  2026_09_20_000004_create_roles_table ................................................................................................ 52.96ms DONE
+  2026_09_20_000005_create_user_roles_table .......................................................................................... 240.98ms DONE
+  2026_09_20_000006_create_audit_logs_table .......................................................................................... 209.33ms DONE
+  2026_09_20_000007_create_notifications_table ....................................................................................... 115.40ms DONE
+  2026_09_20_000008_create_instruments_table .......................................................................................... 59.63ms DONE
+  2026_09_20_000009_create_instrument_areas_table .................................................................................... 119.24ms DONE
+  2026_09_20_000010_create_instrument_parameters_table ............................................................................... 110.88ms DONE
+  2026_09_20_000011_create_instrument_criteria_table ................................................................................. 125.53ms DONE
+  2026_09_20_000012_create_task_forces_table ......................................................................................... 213.12ms DONE
+  2026_09_20_000013_create_task_force_members_table .................................................................................. 294.90ms DONE
+  2026_09_20_000014_create_accreditations_table ...................................................................................... 225.73ms DONE
+  2026_09_20_000015_create_accreditation_stage_histories_table ....................................................................... 303.04ms DONE
+  2026_09_20_000016_create_compliance_requirements_table ............................................................................. 219.47ms DONE
+  2026_09_20_000017_create_compliance_comments_table ................................................................................. 217.39ms DONE
+  2026_09_20_000018_create_document_categories_table .................................................................................. 27.73ms DONE
+  2026_09_20_000019_create_documents_table ........................................................................................... 455.32ms DONE
+  2026_09_20_000020_create_accreditation_document_links_table ........................................................................ 245.99ms DONE
+  2026_09_20_000021_create_ocr_results_table ......................................................................................... 251.42ms DONE
+  2026_09_20_000022_create_document_reviews_table .................................................................................... 249.58ms DONE
+  2026_09_25_000001_add_campus_and_logo_to_colleges_table ............................................................................ 136.57ms DONE
+  2026_09_29_175338_add_icon_to_document_categories_table ............................................................................. 59.13ms DONE
+  2026_09_30_000001_add_criterion_and_external_url_to_documents_table ................................................................ 889.53ms DONE
+  2026_10_07_104019_add_archived_at_to_documents_table ................................................................................ 98.66ms DONE
+  2026_10_09_000001_create_accreditation_results_table ............................................................................... 478.56ms DONE
+  2026_10_09_100001_add_created_by_to_document_categories_table ...................................................................... 189.51ms DONE
+  2026_10_09_100002_create_office_categories_table ................................................................................... 230.30ms DONE
+  2026_10_09_100003_add_office_category_id_to_documents_table ........................................................................ 235.01ms DONE
+  2026_10_10_000001_add_program_and_pending_status_to_users_table .................................................................... 352.18ms DONE
+  2026_10_10_000002_add_sort_order_to_roles_table ..................................................................................... 81.43ms DONE
+  2026_10_10_000003_add_is_primary_to_user_roles_table ................................................................................ 85.62ms DONE
+  2026_10_10_000004_make_users_name_nullable .......................................................................................... 95.99ms DONE
+  2026_10_10_000005_keep_office_categories_when_creator_is_deleted ................................................................... 296.37ms DONE
+  2026_10_11_000001_add_contact_number_to_users_table ................................................................................ 142.02ms DONE
+  2026_10_12_000001_harden_audit_logs_table .......................................................................................... 340.07ms DONE
+  2026_10_12_000002_create_system_settings_table ..................................................................................... 168.87ms DONE
+  2026_10_13_000001_add_builder_fields_to_instrument_tables ................................................................................ 1s DONE
+  2026_10_13_000002_rename_retired_at_to_archived_at_on_instrument_tables ............................................................. 77.70ms DONE
+  2026_10_13_000003_create_self_survey_tables .............................................................................................. 1s DONE
+  2026_10_14_000001_reshape_accreditations_for_the_pipeline .......................................................................... 584.50ms DONE
+  2026_10_14_000002_split_graduate_instrument_type_and_add_program_degree_level ...................................................... 308.87ms DONE
+  2026_10_14_000003_create_accreditation_memos_table ................................................................................. 364.92ms DONE
+  2026_10_15_000001_rebuild_task_force_tables ........................................................................................ 866.66ms DONE
+  2026_10_15_000002_add_messenger_link ............................................................................................... 259.38ms DONE
+  2026_10_15_000003_add_pending_changes_to_task_force_members ........................................................................ 393.23ms DONE
+  2026_10_16_000001_add_program_instrument_copies .......................................................................................... 1s DONE
+  2026_10_17_000001_create_program_copcs_table ....................................................................................... 640.73ms DONE
+  2026_10_17_000002_rebuild_accreditation_results_tables ................................................................................... 1s DONE
+  2026_10_23_000001_add_lapse_to_programs_table ...................................................................................... 445.54ms DONE
+  2026_10_24_000001_rename_not_yet_surveyed_level_to_not_yet_accreditable .............................................................. 0.95ms DONE
+  2026_10_24_000002_revisits_keep_every_area_and_work_out_the_grand_mean ............................................................. 198.59ms DONE
+  2026_10_24_000003_add_follow_up_decisions_to_accreditation_results ................................................................. 505.42ms DONE
+  2026_10_25_000001_add_form_to_instruments_table ..................................................................................... 98.43ms DONE
+  2026_10_25_000002_add_is_required_to_instrument_areas_table ......................................................................... 86.75ms DONE
+  2026_10_25_000003_add_template_url_to_instrument_areas_table ........................................................................ 89.51ms DONE
+  2026_10_25_000004_add_is_picked_to_instrument_areas_table ........................................................................... 80.18ms DONE
+  2026_10_26_000001_add_area_profiles_to_documents_and_instrument_areas .............................................................. 596.30ms DONE
+  2026_10_26_000002_add_is_reiterated_to_accreditation_result_areas ................................................................... 69.97ms DONE
+  2026_10_27_000001_create_monitoring_reminders_table ................................................................................ 269.91ms DONE
+  2026_10_27_000002_add_import_fields_to_accreditation_results_table ................................................................. 377.09ms DONE
+  2026_10_28_000001_create_document_requests_tables ........................................................................................ 1s DONE
+  2026_10_30_000001_add_unread_index_to_notifications_table ........................................................................... 44.99ms DONE
+  2026_10_30_000002_add_email_settings ............................................................................................... 124.25ms DONE
+  2026_10_31_000001_rebuild_ocr_results_table ........................................................................................ 843.39ms DONE
+  2026_10_31_000002_add_pages_read_to_ocr_results_table .............................................................................. 103.96ms DONE
+  2026_11_01_101902_add_external_url_to_program_copcs_table ........................................................................... 97.78ms DONE
+  2026_11_02_000001_add_phase_2_self_survey .......................................................................................... 679.97ms DONE
+  2026_11_02_000002_clear_outdated_narrative_profile_links ............................................................................. 2.34ms DONE
+  2026_11_02_112745_create_instrument_edit_snapshots_table ........................................................................... 268.73ms DONE
+  2026_11_02_130000_add_archived_at_to_instruments_table .............................................................................. 93.12ms DONE
+  2026_11_03_000001_add_step_4_workspace_schema ............................................................................................ 2s DONE
+  2026_11_03_000002_create_mock_accreditation_tables ....................................................................................... 1s DONE
+  2026_11_03_000003_create_accreditation_external_accreditors_table .................................................................. 550.97ms DONE
+  2026_11_03_000004_add_accreditation_id_to_accreditation_results_table .............................................................. 326.73ms DONE
+  2026_11_03_000005_add_mock_ended_at_to_accreditations_table ........................................................................ 462.96ms DONE
+  2026_11_03_000006_one_self_survey_per_accreditation_and_detach_old_evidence ......................................................... 62.49ms DONE
+  2026_11_04_000001_add_stopped_status_to_ocr_results_table ........................................................................... 14.00ms DONE
+  2026_11_06_165845_create_reminder_runs_table ........................................................................................ 50.77ms DONE
+  2026_11_07_000001_add_area_rename_to_instrument_areas .............................................................................. 470.25ms DONE
+  2026_11_07_000002_add_survey_visit_access_and_accreditor_roles ..................................................................... 927.13ms DONE
+  2026_11_07_000003_update_external_accreditor_roles .................................................................................. 14.64ms DONE
+  2026_11_08_000001_drop_mock_ended_columns_from_accreditations_table ................................................................ 402.07ms DONE
+  2026_11_09_000001_rename_self_survey_submit_to_marked_done ......................................................................... 396.30ms DONE
+  2026_11_10_000001_keep_one_role_per_user ........................................................................................... 102.46ms DONE
+  2026_11_10_000002_rename_college_head_role_to_dean ................................................................................... 0.38ms DONE
+  2026_11_10_000003_add_done_to_mock_comments ........................................................................................ 564.88ms DONE
+  2026_11_10_133049_add_compliance_action_id_to_documents_table ...................................................................... 281.06ms DONE
+  2026_11_10_140001_drop_external_accreditor_roles ................................................................................... 123.61ms DONE
+  2026_11_10_140002_create_sign_in_links_table ....................................................................................... 252.29ms DONE
+  2026_11_12_000001_rename_dean_role_to_dean_director .................................................................................. 1.19ms DONE
+  2026_11_13_000001_rename_dean_role_to_college_dean_director .......................................................................... 0.23ms DONE
+  2026_11_13_000002_switch_bundled_college_logos_to_webp ............................................................................... 0.59ms DONE
+  2026_11_14_000001_create_institutional_accreditation_tables .............................................................................. 4s DONE
+  2026_11_14_000002_create_campuses_table ............................................................................................ 551.35ms DONE
+  2026_11_14_000003_add_campus_to_institutional_tables ............................................................................... 515.56ms DONE
+  2026_11_14_000004_create_institutional_results_table ............................................................................... 399.97ms DONE
+  2026_11_14_000005_create_institutional_reminders_table ............................................................................. 170.70ms DONE
+  2026_11_16_000001_create_institutions_table .............................................................................................. 1s DONE
+  2026_11_17_000001_add_best_practices_to_institutional_self_surveys .................................................................. 74.81ms DONE
+  2026_11_17_000001_add_is_general_to_accreditation_result_areas ...................................................................... 76.70ms DONE
+  2026_11_17_000002_add_soft_deletes_to_program_copcs_table .......................................................................... 329.51ms DONE
+  2026_11_17_000002_create_institutional_compliance_entries_table .......................................................................... 1s DONE
+  2026_11_17_000003_add_phase_out_to_programs_table .................................................................................. 563.90ms DONE
+  2026_11_17_000003_rename_institutional_team_to_task_force ........................................................................... 85.67ms DONE
+  2026_11_17_000004_add_survey_visit_access_to_institutional_accreditations .......................................................... 568.01ms DONE
+  2026_11_18_093425_add_file_removed_at_to_documents_and_ocr_results ................................................................. 266.89ms DONE
+  2026_11_18_180024_restore_colleges_campus_name ....................................................................................... 1.86ms DONE
+  2026_11_19_000001_reshape_institutional_accreditation_pipeline ........................................................................... 2s DONE
+  2026_11_19_000002_create_institutional_notices_table ............................................................................... 260.47ms DONE
+  2026_11_19_000003_add_kind_to_institutional_notices_table .......................................................................... 116.74ms DONE
+  2026_11_20_000001_create_institutional_result_files_table .......................................................................... 632.18ms DONE
+  2026_11_20_000002_add_area_weights_to_institutional_results_table ................................................................... 74.00ms DONE
+  2026_11_20_000003_make_institutional_results_belong_to_institutions ................................................................ 937.10ms DONE
+  2026_11_21_000001_add_revisit_to_institutional_results_outcome ...................................................................... 99.07ms DONE
+  2026_11_21_000002_add_timeliness_to_institutional_results_table .................................................................... 152.09ms DONE
+  2026_11_21_000003_add_complying_to_institutional_accreditations_pipeline ........................................................... 804.07ms DONE
+  2026_11_23_000001_let_ocr_results_belong_to_institutions ........................................................................... 797.99ms DONE
+  2026_11_25_000001_add_kind_to_institutional_recommendations ......................................................................... 89.08ms DONE
+
+[db-seed] Loading starting data. This can take a few minutes.
+
+   INFO  Seeding database.  
+
+  Database\Seeders\CollegeSeeder ........................................................................................................... RUNNING  
+  Database\Seeders\CollegeSeeder ....................................................................................................... 250 ms DONE  
+
+  Database\Seeders\ProgramSeeder ........................................................................................................... RUNNING  
+  Database\Seeders\ProgramSeeder ....................................................................................................... 803 ms DONE  
+
+  Database\Seeders\RoleSeeder .............................................................................................................. RUNNING  
+  Database\Seeders\RoleSeeder ........................................................................................................... 40 ms DONE  
+
+  Database\Seeders\AaccupMasterInstrumentSeeder ............................................................................................ RUNNING  
+  Database\Seeders\AaccupMasterInstrumentSeeder ........................................................................................ 414 ms DONE  
+
+  Database\Seeders\AaccupGradEdMasterInstrumentSeeder ...................................................................................... RUNNING  
+  Database\Seeders\AaccupGradEdMasterInstrumentSeeder .................................................................................. 375 ms DONE  
+
+  Database\Seeders\AaccupGradTeacherEdMasterInstrumentSeeder ............................................................................... RUNNING  
+  Database\Seeders\AaccupGradTeacherEdMasterInstrumentSeeder ........................................................................... 325 ms DONE  
+
+  Database\Seeders\AaccupInstitutionalMasterInstrumentSeeder ............................................................................... RUNNING  
+  Database\Seeders\AaccupInstitutionalMasterInstrumentSeeder ........................................................................... 299 ms DONE  
+
+  Database\Seeders\AaccupPhaseTwoMasterInstrumentSeeder .................................................................................... RUNNING  
+  Database\Seeders\AaccupPhaseTwoMasterInstrumentSeeder ................................................................................ 312 ms DONE  
+
+  Database\Seeders\AreaTemplateSeeder ...................................................................................................... RUNNING  
+  Database\Seeders\AreaTemplateSeeder .................................................................................................. 155 ms DONE  
+
+  Database\Seeders\CommonDocumentSeeder .................................................................................................... RUNNING  
+  Database\Seeders\CommonDocumentSeeder ................................................................................................. 38 ms DONE  
+
+  Database\Seeders\UserSeeder .............................................................................................................. RUNNING  
+  Database\Seeders\UserSeeder .......................................................................................................... 201 ms DONE  
+
+
+   INFO  Seeding database.  
+
+  Database\Seeders\DemoDataSeeder .......................................................................................................... RUNNING  
+  Database\Seeders\SampleCopcSeeder ........................................................................................................ RUNNING  
+Sample COPCs added for 7 programs.
+  Database\Seeders\SampleCopcSeeder .................................................................................................... 293 ms DONE  
+
+  Database\Seeders\SampleSurveyResultsSeeder ............................................................................................... RUNNING  
+Sample survey results: 417 results recorded.
+  Database\Seeders\SampleSurveyResultsSeeder ........................................................................................ 17,326 ms DONE  
+
+  Database\Seeders\SampleProgramCopcsSeeder ................................................................................................ RUNNING  
+Sample COPCs added for 120 programs.
+  Database\Seeders\SampleProgramCopcsSeeder .......................................................................................... 7,815 ms DONE  
+
+  Database\Seeders\SampleNeedsAttentionSeeder .............................................................................................. RUNNING  
+Needs attention: 2 follow_up results recorded.
+Needs attention: 2 revisit results recorded.
+Needs attention: 2 visits with no result added.
+  Database\Seeders\SampleNeedsAttentionSeeder .......................................................................................... 179 ms DONE  
+
+  Database\Seeders\SampleNursingPhaseTwoSeeder ............................................................................................. RUNNING  
+Added BSN (3rd Survey, Phase 2) at Preparing evidence, accreditation #3.
+Added MAN (Preliminary Survey) at Forming task force, accreditation #4.
+  Database\Seeders\SampleNursingPhaseTwoSeeder ......................................................................................... 810 ms DONE  
+
+  Database\Seeders\SampleSurveyLadderSeeder ................................................................................................ RUNNING  
+Added BSCHEM (1st Survey) at Preparing evidence, accreditation #5.
+Added BSMET (2nd Survey) at Preparing evidence, accreditation #6.
+Added BSCS (3rd Survey, Phase 1) at Preparing evidence, accreditation #7.
+Added MNE (3rd Survey, Phase 1) at Preparing evidence, accreditation #8.
+Added BSEE (4th Survey, Phase 1) at Preparing evidence, accreditation #9.
+Added BSME (4th Survey, Phase 2) at Preparing evidence, accreditation #10.
+Added BSCE (4th Survey, 1st Cycle) at Preparing evidence, accreditation #11.
+  Database\Seeders\SampleSurveyLadderSeeder ......................................................................................... 13,824 ms DONE  
+
+  Database\Seeders\SampleSentRemindersSeeder ............................................................................................... RUNNING  
+  Database\Seeders\SampleSentRemindersSeeder ........................................................................................... 453 ms DONE  
+
+  Database\Seeders\SampleReminderRunsSeeder ................................................................................................ RUNNING  
+  Database\Seeders\SampleReminderRunsSeeder ............................................................................................ 520 ms DONE  
+
+  Database\Seeders\SampleDocumentRequestsSeeder ............................................................................................ RUNNING  
+  Database\Seeders\SampleDocumentRequestsSeeder ...................................................................................... 1,164 ms DONE  
+
+  Database\Seeders\DemoDataSeeder ................................................................................................... 42,398 ms DONE  
+
+[db-seed] Starting data loaded.
+[rebuild] Step 5 of 6: web server and services
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+Synchronizing state of mysql.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable mysql
+Synchronizing state of php8.4-fpm.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable php8.4-fpm
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+Created symlink /etc/systemd/system/multi-user.target.wants/iqarchive-queue.service → /etc/systemd/system/iqarchive-queue.service.
+Created symlink /etc/systemd/system/timers.target.wants/iqarchive-scheduler.timer → /etc/systemd/system/iqarchive-scheduler.timer.
+[install] Web server and background services are running.
+[install] PASS: IQArchive responds at http://192.168.56.101
+[rebuild] Step 6 of 6: final checks
+[rebuild]   health=200 login=200 demo=302 queue=active scheduler=active
+[rebuild] PASS: rebuilt in 1 min 58 sec.
+[rebuild] Open http://192.168.56.101/dev/login/sysadmin
+exit status 0

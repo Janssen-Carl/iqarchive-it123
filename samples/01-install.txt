@@ -1,0 +1,760 @@
+[install] Checks passed (16649 MB disk, 3916 MB memory).
+[install] Installing: nginx mysql-server php8.4-fpm php8.4-cli php8.4-mysql php8.4-mbstring php8.4-xml php8.4-curl php8.4-zip php8.4-gd php8.4-intl php8.4-bcmath python3-venv libgl1
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following additional packages will be installed:
+  libcgi-fast-perl libcgi-pm-perl libclone-perl libdrm-intel1
+  libencode-locale-perl libevent-pthreads-2.1-7t64 libfcgi-bin libfcgi-perl
+  libfcgi0t64 libgbm1 libgl1-mesa-dri libglvnd0 libglx-mesa0 libglx0
+  libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
+  libhttp-date-perl libhttp-message-perl libio-html-perl libllvm20
+  liblwp-mediatypes-perl libmecab2 libpciaccess0 libprotobuf-lite32t64
+  libtimedate-perl liburi-perl libvulkan1 libwayland-client0 libx11-xcb1
+  libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-shm0
+  libxcb-sync1 libxcb-xfixes0 libxshmfence1 libxxf86vm1 libzip4t64
+  mecab-ipadic mecab-ipadic-utf8 mecab-utils mesa-libgallium
+  mesa-vulkan-drivers mysql-client-8.0 mysql-client-core-8.0 mysql-common
+  mysql-server-8.0 mysql-server-core-8.0 nginx-common php-common php8.4-common
+  php8.4-opcache php8.4-readline python3-pip-whl python3-setuptools-whl
+  python3.12-venv
+Suggested packages:
+  libdata-dump-perl libipc-sharedcache-perl libio-compress-brotli-perl
+  libbusiness-isbn-perl libregexp-ipv6-perl libwww-perl mailx tinyca fcgiwrap
+  nginx-doc ssl-cert php-pear
+The following NEW packages will be installed:
+  libcgi-fast-perl libcgi-pm-perl libclone-perl libdrm-intel1
+  libencode-locale-perl libevent-pthreads-2.1-7t64 libfcgi-bin libfcgi-perl
+  libfcgi0t64 libgbm1 libgl1 libgl1-mesa-dri libglvnd0 libglx-mesa0 libglx0
+  libhtml-parser-perl libhtml-tagset-perl libhtml-template-perl
+  libhttp-date-perl libhttp-message-perl libio-html-perl libllvm20
+  liblwp-mediatypes-perl libmecab2 libpciaccess0 libprotobuf-lite32t64
+  libtimedate-perl liburi-perl libvulkan1 libwayland-client0 libx11-xcb1
+  libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-shm0
+  libxcb-sync1 libxcb-xfixes0 libxshmfence1 libxxf86vm1 libzip4t64
+  mecab-ipadic mecab-ipadic-utf8 mecab-utils mesa-libgallium
+  mesa-vulkan-drivers mysql-client-8.0 mysql-client-core-8.0 mysql-common
+  mysql-server mysql-server-8.0 mysql-server-core-8.0 nginx nginx-common
+  php-common php8.4-bcmath php8.4-cli php8.4-common php8.4-curl php8.4-fpm
+  php8.4-gd php8.4-intl php8.4-mbstring php8.4-mysql php8.4-opcache
+  php8.4-readline php8.4-xml php8.4-zip python3-pip-whl python3-setuptools-whl
+  python3-venv python3.12-venv
+Preconfiguring packages ...
+0 upgraded, 72 newly installed, 0 to remove and 37 not upgraded.
+After this operation, 567 MB of additional disk space will be used.
+Selecting previously unselected package mysql-common.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 88494 files and directories currently installed.)
+Preparing to unpack .../0-mysql-common_5.8+1.1.0build1_all.deb ...
+Unpacking mysql-common (5.8+1.1.0build1) ...
+Selecting previously unselected package mysql-client-core-8.0.
+Preparing to unpack .../1-mysql-client-core-8.0_8.0.46-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking mysql-client-core-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Selecting previously unselected package mysql-client-8.0.
+Preparing to unpack .../2-mysql-client-8.0_8.0.46-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking mysql-client-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Selecting previously unselected package libevent-pthreads-2.1-7t64:amd64.
+Preparing to unpack .../3-libevent-pthreads-2.1-7t64_2.1.12-stable-9ubuntu2.2_amd64.deb ...
+Unpacking libevent-pthreads-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.2) ...
+Selecting previously unselected package libmecab2:amd64.
+Preparing to unpack .../4-libmecab2_0.996-14ubuntu4_amd64.deb ...
+Unpacking libmecab2:amd64 (0.996-14ubuntu4) ...
+Selecting previously unselected package libprotobuf-lite32t64:amd64.
+Preparing to unpack .../5-libprotobuf-lite32t64_3.21.12-8.2ubuntu0.4_amd64.deb ...
+Unpacking libprotobuf-lite32t64:amd64 (3.21.12-8.2ubuntu0.4) ...
+Selecting previously unselected package mysql-server-core-8.0.
+Preparing to unpack .../6-mysql-server-core-8.0_8.0.46-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking mysql-server-core-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Setting up mysql-common (5.8+1.1.0build1) ...
+update-alternatives: using /etc/mysql/my.cnf.fallback to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+Selecting previously unselected package mysql-server-8.0.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 88713 files and directories currently installed.)
+Preparing to unpack .../00-mysql-server-8.0_8.0.46-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking mysql-server-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Selecting previously unselected package libhtml-tagset-perl.
+Preparing to unpack .../01-libhtml-tagset-perl_3.20-6_all.deb ...
+Unpacking libhtml-tagset-perl (3.20-6) ...
+Selecting previously unselected package liburi-perl.
+Preparing to unpack .../02-liburi-perl_5.27-1_all.deb ...
+Unpacking liburi-perl (5.27-1) ...
+Selecting previously unselected package libhtml-parser-perl:amd64.
+Preparing to unpack .../03-libhtml-parser-perl_3.81-1ubuntu0.1_amd64.deb ...
+Unpacking libhtml-parser-perl:amd64 (3.81-1ubuntu0.1) ...
+Selecting previously unselected package libcgi-pm-perl.
+Preparing to unpack .../04-libcgi-pm-perl_4.63-1_all.deb ...
+Unpacking libcgi-pm-perl (4.63-1) ...
+Selecting previously unselected package libfcgi0t64:amd64.
+Preparing to unpack .../05-libfcgi0t64_2.4.2-2.1ubuntu0.24.04.1_amd64.deb ...
+Unpacking libfcgi0t64:amd64 (2.4.2-2.1ubuntu0.24.04.1) ...
+Selecting previously unselected package libfcgi-perl.
+Preparing to unpack .../06-libfcgi-perl_0.82+ds-3build2_amd64.deb ...
+Unpacking libfcgi-perl (0.82+ds-3build2) ...
+Selecting previously unselected package libcgi-fast-perl.
+Preparing to unpack .../07-libcgi-fast-perl_1%3a2.17-1_all.deb ...
+Unpacking libcgi-fast-perl (1:2.17-1) ...
+Selecting previously unselected package libclone-perl:amd64.
+Preparing to unpack .../08-libclone-perl_0.46-1build3_amd64.deb ...
+Unpacking libclone-perl:amd64 (0.46-1build3) ...
+Selecting previously unselected package libpciaccess0:amd64.
+Preparing to unpack .../09-libpciaccess0_0.17-3ubuntu0.24.04.3_amd64.deb ...
+Unpacking libpciaccess0:amd64 (0.17-3ubuntu0.24.04.3) ...
+Selecting previously unselected package libdrm-intel1:amd64.
+Preparing to unpack .../10-libdrm-intel1_2.4.125-1ubuntu0.1~24.04.2_amd64.deb ...
+Unpacking libdrm-intel1:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...
+Selecting previously unselected package libencode-locale-perl.
+Preparing to unpack .../11-libencode-locale-perl_1.05-3_all.deb ...
+Unpacking libencode-locale-perl (1.05-3) ...
+Selecting previously unselected package libfcgi-bin.
+Preparing to unpack .../12-libfcgi-bin_2.4.2-2.1ubuntu0.24.04.1_amd64.deb ...
+Unpacking libfcgi-bin (2.4.2-2.1ubuntu0.24.04.1) ...
+Selecting previously unselected package libllvm20:amd64.
+Preparing to unpack .../13-libllvm20_1%3a20.1.2-0ubuntu1~24.04.3_amd64.deb ...
+Unpacking libllvm20:amd64 (1:20.1.2-0ubuntu1~24.04.3) ...
+Selecting previously unselected package libx11-xcb1:amd64.
+Preparing to unpack .../14-libx11-xcb1_2%3a1.8.7-1ubuntu0.1_amd64.deb ...
+Unpacking libx11-xcb1:amd64 (2:1.8.7-1ubuntu0.1) ...
+Selecting previously unselected package libxcb-dri3-0:amd64.
+Preparing to unpack .../15-libxcb-dri3-0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-dri3-0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-present0:amd64.
+Preparing to unpack .../16-libxcb-present0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-present0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-randr0:amd64.
+Preparing to unpack .../17-libxcb-randr0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-randr0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-sync1:amd64.
+Preparing to unpack .../18-libxcb-sync1_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-sync1:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-xfixes0:amd64.
+Preparing to unpack .../19-libxcb-xfixes0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-xfixes0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxshmfence1:amd64.
+Preparing to unpack .../20-libxshmfence1_1.3-1build5_amd64.deb ...
+Unpacking libxshmfence1:amd64 (1.3-1build5) ...
+Selecting previously unselected package mesa-libgallium:amd64.
+Preparing to unpack .../21-mesa-libgallium_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Selecting previously unselected package libgbm1:amd64.
+Preparing to unpack .../22-libgbm1_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Selecting previously unselected package libvulkan1:amd64.
+Preparing to unpack .../23-libvulkan1_1.3.275.0-1build1_amd64.deb ...
+Unpacking libvulkan1:amd64 (1.3.275.0-1build1) ...
+Selecting previously unselected package libgl1-mesa-dri:amd64.
+Preparing to unpack .../24-libgl1-mesa-dri_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Selecting previously unselected package libxcb-glx0:amd64.
+Preparing to unpack .../25-libxcb-glx0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-glx0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxcb-shm0:amd64.
+Preparing to unpack .../26-libxcb-shm0_1.15-1ubuntu2_amd64.deb ...
+Unpacking libxcb-shm0:amd64 (1.15-1ubuntu2) ...
+Selecting previously unselected package libxxf86vm1:amd64.
+Preparing to unpack .../27-libxxf86vm1_1%3a1.1.4-1build4_amd64.deb ...
+Unpacking libxxf86vm1:amd64 (1:1.1.4-1build4) ...
+Selecting previously unselected package libglx-mesa0:amd64.
+Preparing to unpack .../28-libglx-mesa0_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Selecting previously unselected package libhtml-template-perl.
+Preparing to unpack .../29-libhtml-template-perl_2.97-2_all.deb ...
+Unpacking libhtml-template-perl (2.97-2) ...
+Selecting previously unselected package libtimedate-perl.
+Preparing to unpack .../30-libtimedate-perl_2.3300-2_all.deb ...
+Unpacking libtimedate-perl (2.3300-2) ...
+Selecting previously unselected package libhttp-date-perl.
+Preparing to unpack .../31-libhttp-date-perl_6.06-1ubuntu0.24.04.1_all.deb ...
+Unpacking libhttp-date-perl (6.06-1ubuntu0.24.04.1) ...
+Selecting previously unselected package libio-html-perl.
+Preparing to unpack .../32-libio-html-perl_1.004-3_all.deb ...
+Unpacking libio-html-perl (1.004-3) ...
+Selecting previously unselected package liblwp-mediatypes-perl.
+Preparing to unpack .../33-liblwp-mediatypes-perl_6.04-2_all.deb ...
+Unpacking liblwp-mediatypes-perl (6.04-2) ...
+Selecting previously unselected package libhttp-message-perl.
+Preparing to unpack .../34-libhttp-message-perl_6.45-1ubuntu1_all.deb ...
+Unpacking libhttp-message-perl (6.45-1ubuntu1) ...
+Selecting previously unselected package libwayland-client0:amd64.
+Preparing to unpack .../35-libwayland-client0_1.22.0-2.1build1_amd64.deb ...
+Unpacking libwayland-client0:amd64 (1.22.0-2.1build1) ...
+Selecting previously unselected package libzip4t64:amd64.
+Preparing to unpack .../36-libzip4t64_1.7.3-1.1ubuntu2_amd64.deb ...
+Unpacking libzip4t64:amd64 (1.7.3-1.1ubuntu2) ...
+Selecting previously unselected package mecab-utils.
+Preparing to unpack .../37-mecab-utils_0.996-14ubuntu4_amd64.deb ...
+Unpacking mecab-utils (0.996-14ubuntu4) ...
+Selecting previously unselected package mecab-ipadic.
+Preparing to unpack .../38-mecab-ipadic_2.7.0-20070801+main-3_all.deb ...
+Unpacking mecab-ipadic (2.7.0-20070801+main-3) ...
+Selecting previously unselected package mecab-ipadic-utf8.
+Preparing to unpack .../39-mecab-ipadic-utf8_2.7.0-20070801+main-3_all.deb ...
+Unpacking mecab-ipadic-utf8 (2.7.0-20070801+main-3) ...
+Selecting previously unselected package mesa-vulkan-drivers:amd64.
+Preparing to unpack .../40-mesa-vulkan-drivers_25.2.8-0ubuntu0.24.04.5_amd64.deb ...
+Unpacking mesa-vulkan-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Selecting previously unselected package mysql-server.
+Preparing to unpack .../41-mysql-server_8.0.46-0ubuntu0.24.04.5_all.deb ...
+Unpacking mysql-server (8.0.46-0ubuntu0.24.04.5) ...
+Selecting previously unselected package nginx-common.
+Preparing to unpack .../42-nginx-common_1.24.0-2ubuntu7.21_all.deb ...
+Unpacking nginx-common (1.24.0-2ubuntu7.21) ...
+Selecting previously unselected package nginx.
+Preparing to unpack .../43-nginx_1.24.0-2ubuntu7.21_amd64.deb ...
+Unpacking nginx (1.24.0-2ubuntu7.21) ...
+Selecting previously unselected package php-common.
+Preparing to unpack .../44-php-common_2%3a101~+ubuntu24.04.1+deb.sury.org+1_all.deb ...
+Unpacking php-common (2:101~+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-common.
+Preparing to unpack .../45-php8.4-common_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-common (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-bcmath.
+Preparing to unpack .../46-php8.4-bcmath_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-bcmath (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-opcache.
+Preparing to unpack .../47-php8.4-opcache_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-opcache (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-readline.
+Preparing to unpack .../48-php8.4-readline_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-readline (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-cli.
+Preparing to unpack .../49-php8.4-cli_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-cli (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-curl.
+Preparing to unpack .../50-php8.4-curl_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-curl (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-fpm.
+Preparing to unpack .../51-php8.4-fpm_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-fpm (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-gd.
+Preparing to unpack .../52-php8.4-gd_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-gd (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-intl.
+Preparing to unpack .../53-php8.4-intl_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-intl (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-mbstring.
+Preparing to unpack .../54-php8.4-mbstring_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-mbstring (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-mysql.
+Preparing to unpack .../55-php8.4-mysql_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-mysql (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-xml.
+Preparing to unpack .../56-php8.4-xml_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-xml (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package php8.4-zip.
+Preparing to unpack .../57-php8.4-zip_8.4.28-2+ubuntu24.04.1+deb.sury.org+1_amd64.deb ...
+Unpacking php8.4-zip (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Selecting previously unselected package python3-pip-whl.
+Preparing to unpack .../58-python3-pip-whl_24.0+dfsg-1ubuntu1.3_all.deb ...
+Unpacking python3-pip-whl (24.0+dfsg-1ubuntu1.3) ...
+Selecting previously unselected package python3-setuptools-whl.
+Preparing to unpack .../59-python3-setuptools-whl_68.1.2-2ubuntu1.2_all.deb ...
+Unpacking python3-setuptools-whl (68.1.2-2ubuntu1.2) ...
+Selecting previously unselected package python3.12-venv.
+Preparing to unpack .../60-python3.12-venv_3.12.3-1ubuntu0.17_amd64.deb ...
+Unpacking python3.12-venv (3.12.3-1ubuntu0.17) ...
+Selecting previously unselected package python3-venv.
+Preparing to unpack .../61-python3-venv_3.12.3-0ubuntu2.1_amd64.deb ...
+Unpacking python3-venv (3.12.3-0ubuntu2.1) ...
+Selecting previously unselected package libglvnd0:amd64.
+Preparing to unpack .../62-libglvnd0_1.7.0-1build1_amd64.deb ...
+Unpacking libglvnd0:amd64 (1.7.0-1build1) ...
+Selecting previously unselected package libglx0:amd64.
+Preparing to unpack .../63-libglx0_1.7.0-1build1_amd64.deb ...
+Unpacking libglx0:amd64 (1.7.0-1build1) ...
+Selecting previously unselected package libgl1:amd64.
+Preparing to unpack .../64-libgl1_1.7.0-1build1_amd64.deb ...
+Unpacking libgl1:amd64 (1.7.0-1build1) ...
+Setting up libprotobuf-lite32t64:amd64 (3.21.12-8.2ubuntu0.4) ...
+Setting up libxcb-dri3-0:amd64 (1.15-1ubuntu2) ...
+Setting up php-common (2:101~+ubuntu24.04.1+deb.sury.org+1) ...
+Created symlink /etc/systemd/system/timers.target.wants/phpsessionclean.timer → /usr/lib/systemd/system/phpsessionclean.timer.
+Setting up libx11-xcb1:amd64 (2:1.8.7-1ubuntu0.1) ...
+Setting up libpciaccess0:amd64 (0.17-3ubuntu0.24.04.3) ...
+Setting up libmecab2:amd64 (0.996-14ubuntu4) ...
+Setting up mysql-client-core-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Setting up python3-setuptools-whl (68.1.2-2ubuntu1.2) ...
+Setting up libxcb-xfixes0:amd64 (1.15-1ubuntu2) ...
+Setting up python3-pip-whl (24.0+dfsg-1ubuntu1.3) ...
+Setting up libclone-perl:amd64 (0.46-1build3) ...
+Setting up libevent-pthreads-2.1-7t64:amd64 (2.1.12-stable-9ubuntu2.2) ...
+Setting up libfcgi0t64:amd64 (2.4.2-2.1ubuntu0.24.04.1) ...
+Setting up libglvnd0:amd64 (1.7.0-1build1) ...
+Setting up libhtml-tagset-perl (3.20-6) ...
+Setting up libxcb-glx0:amd64 (1.15-1ubuntu2) ...
+Setting up libdrm-intel1:amd64 (2.4.125-1ubuntu0.1~24.04.2) ...
+Setting up liblwp-mediatypes-perl (6.04-2) ...
+Setting up libfcgi-bin (2.4.2-2.1ubuntu0.24.04.1) ...
+Setting up php8.4-common (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/calendar.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/ctype.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/exif.ini with new version
+1
+Creating config file /etc/php/8.4/mods-available/fileinfo.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/ffi.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/ftp.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/gettext.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/iconv.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/pdo.ini with new version
+2
+Creating config file /etc/php/8.4/mods-available/phar.ini with new version
+3
+Creating config file /etc/php/8.4/mods-available/posix.ini with new version
+4
+Creating config file /etc/php/8.4/mods-available/shmop.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/sockets.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/sysvmsg.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/sysvsem.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/sysvshm.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/tokenizer.ini with new version
+Setting up nginx-common (1.24.0-2ubuntu7.21) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/nginx.service → /usr/lib/systemd/system/nginx.service.
+Setting up libencode-locale-perl (1.05-3) ...
+Setting up libxcb-shm0:amd64 (1.15-1ubuntu2) ...
+Setting up php8.4-gd (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/gd.ini with new version
+Setting up php8.4-curl (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/curl.ini with new version
+Setting up libxxf86vm1:amd64 (1:1.1.4-1build4) ...
+Setting up libxcb-present0:amd64 (1.15-1ubuntu2) ...
+Setting up php8.4-bcmath (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/bcmath.ini with new version
+Setting up libxcb-sync1:amd64 (1.15-1ubuntu2) ...
+Setting up mecab-utils (0.996-14ubuntu4) ...
+Setting up libio-html-perl (1.004-3) ...
+Setting up mysql-server-core-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Setting up libllvm20:amd64 (1:20.1.2-0ubuntu1~24.04.3) ...
+Setting up libvulkan1:amd64 (1.3.275.0-1build1) ...
+Setting up libtimedate-perl (2.3300-2) ...
+Setting up libxshmfence1:amd64 (1.3-1build5) ...
+Setting up libxcb-randr0:amd64 (1.15-1ubuntu2) ...
+Setting up mysql-client-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+Setting up libfcgi-perl (0.82+ds-3build2) ...
+Setting up php8.4-xml (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/dom.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/simplexml.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/xml.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/xmlreader.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/xmlwriter.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/xsl.ini with new version
+Setting up libzip4t64:amd64 (1.7.3-1.1ubuntu2) ...
+Setting up php8.4-opcache (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/opcache.ini with new version
+Setting up liburi-perl (5.27-1) ...
+Setting up php8.4-intl (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/intl.ini with new version
+Setting up libwayland-client0:amd64 (1.22.0-2.1build1) ...
+Setting up mysql-server-8.0 (8.0.46-0ubuntu0.24.04.5) ...
+update-alternatives: using /etc/mysql/mysql.cnf to provide /etc/mysql/my.cnf (my.cnf) in auto mode
+Renaming removed key_buffer and myisam-recover options (if present)
+mysqld will log errors to /var/log/mysql/error.log
+mysqld is running as pid 8682
+Created symlink /etc/systemd/system/multi-user.target.wants/mysql.service → /usr/lib/systemd/system/mysql.service.
+Setting up mesa-vulkan-drivers:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up libhttp-date-perl (6.06-1ubuntu0.24.04.1) ...
+Setting up mesa-libgallium:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up php8.4-readline (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/readline.ini with new version
+Setting up mecab-ipadic (2.7.0-20070801+main-3) ...
+Compiling IPA dictionary for Mecab.  This takes long time...
+reading /usr/share/mecab/dic/ipadic/unk.def ... 40
+emitting double-array:   9% |###                                        | emitting double-array:  18% |#######                                    | emitting double-array:  27% |###########                                | emitting double-array:  36% |###############                            | emitting double-array:  45% |###################                        | emitting double-array:  54% |#######################                    | emitting double-array:  63% |###########################                | emitting double-array:  72% |###############################            | emitting double-array:  81% |###################################        | emitting double-array:  90% |#######################################    | emitting double-array: 100% |###########################################| 
+/usr/share/mecab/dic/ipadic/model.def is not found. skipped.
+reading /usr/share/mecab/dic/ipadic/Noun.demonst.csv ... 120
+reading /usr/share/mecab/dic/ipadic/Filler.csv ... 19
+reading /usr/share/mecab/dic/ipadic/Adj.csv ... 27210
+reading /usr/share/mecab/dic/ipadic/Prefix.csv ... 221
+reading /usr/share/mecab/dic/ipadic/Noun.nai.csv ... 42
+reading /usr/share/mecab/dic/ipadic/Verb.csv ... 130750
+reading /usr/share/mecab/dic/ipadic/Noun.verbal.csv ... 12146
+reading /usr/share/mecab/dic/ipadic/Adnominal.csv ... 135
+reading /usr/share/mecab/dic/ipadic/Others.csv ... 2
+reading /usr/share/mecab/dic/ipadic/Noun.number.csv ... 42
+reading /usr/share/mecab/dic/ipadic/Noun.place.csv ... 72999
+reading /usr/share/mecab/dic/ipadic/Noun.adjv.csv ... 3328
+reading /usr/share/mecab/dic/ipadic/Noun.proper.csv ... 27328
+reading /usr/share/mecab/dic/ipadic/Noun.name.csv ... 34202
+reading /usr/share/mecab/dic/ipadic/Interjection.csv ... 252
+reading /usr/share/mecab/dic/ipadic/Noun.adverbal.csv ... 795
+reading /usr/share/mecab/dic/ipadic/Noun.others.csv ... 151
+reading /usr/share/mecab/dic/ipadic/Symbol.csv ... 208
+reading /usr/share/mecab/dic/ipadic/Postp-col.csv ... 91
+reading /usr/share/mecab/dic/ipadic/Noun.org.csv ... 16668
+reading /usr/share/mecab/dic/ipadic/Conjunction.csv ... 171
+reading /usr/share/mecab/dic/ipadic/Suffix.csv ... 1393
+reading /usr/share/mecab/dic/ipadic/Postp.csv ... 146
+reading /usr/share/mecab/dic/ipadic/Auxil.csv ... 199
+reading /usr/share/mecab/dic/ipadic/Noun.csv ... 60477
+reading /usr/share/mecab/dic/ipadic/Adverb.csv ... 3032
+emitting double-array:   0% |                                           | emitting double-array:   1% |                                           | emitting double-array:   2% |                                           | emitting double-array:   3% |#                                          | emitting double-array:   4% |#                                          | emitting double-array:   5% |##                                         | emitting double-array:   6% |##                                         | emitting double-array:   7% |###                                        | emitting double-array:   8% |###                                        | emitting double-array:   9% |###                                        | emitting double-array:  10% |####                                       | emitting double-array:  11% |####                                       | emitting double-array:  12% |#####                                      | emitting double-array:  13% |#####                                      | emitting double-array:  14% |######                                     | emitting double-array:  15% |######                                     | emitting double-array:  16% |######                                     | emitting double-array:  17% |#######                                    | emitting double-array:  18% |#######                                    | emitting double-array:  19% |########                                   | emitting double-array:  20% |########                                   | emitting double-array:  21% |#########                                  | emitting double-array:  22% |#########                                  | emitting double-array:  23% |#########                                  | emitting double-array:  24% |##########                                 | emitting double-array:  25% |##########                                 | emitting double-array:  26% |###########                                | emitting double-array:  27% |###########                                | emitting double-array:  28% |############                               | emitting double-array:  29% |############                               | emitting double-array:  30% |############                               | emitting double-array:  31% |#############                              | emitting double-array:  32% |#############                              | emitting double-array:  33% |##############                             | emitting double-array:  34% |##############                             | emitting double-array:  35% |###############                            | emitting double-array:  36% |###############                            | emitting double-array:  37% |###############                            | emitting double-array:  38% |################                           | emitting double-array:  39% |################                           | emitting double-array:  40% |#################                          | emitting double-array:  41% |#################                          | emitting double-array:  42% |##################                         | emitting double-array:  43% |##################                         | emitting double-array:  44% |##################                         | emitting double-array:  45% |###################                        | emitting double-array:  46% |###################                        | emitting double-array:  47% |####################                       | emitting double-array:  48% |####################                       | emitting double-array:  49% |#####################                      | emitting double-array:  50% |#####################                      | emitting double-array:  51% |#####################                      | emitting double-array:  52% |######################                     | emitting double-array:  53% |######################                     | emitting double-array:  54% |#######################                    | emitting double-array:  55% |#######################                    | emitting double-array:  56% |########################                   | emitting double-array:  57% |########################                   | emitting double-array:  58% |########################                   | emitting double-array:  59% |#########################                  | emitting double-array:  60% |#########################                  | emitting double-array:  61% |##########################                 | emitting double-array:  62% |##########################                 | emitting double-array:  63% |###########################                | emitting double-array:  64% |###########################                | emitting double-array:  65% |###########################                | emitting double-array:  66% |############################               | emitting double-array:  67% |############################               | emitting double-array:  68% |#############################              | emitting double-array:  69% |#############################              | emitting double-array:  70% |##############################             | emitting double-array:  71% |##############################             | emitting double-array:  72% |##############################             | emitting double-array:  73% |###############################            | emitting double-array:  74% |###############################            | emitting double-array:  75% |################################           | emitting double-array:  76% |################################           | emitting double-array:  77% |#################################          | emitting double-array:  78% |#################################          | emitting double-array:  79% |#################################          | emitting double-array:  80% |##################################         | emitting double-array:  81% |##################################         | emitting double-array:  82% |###################################        | emitting double-array:  83% |###################################        | emitting double-array:  84% |####################################       | emitting double-array:  85% |####################################       | emitting double-array:  86% |####################################       | emitting double-array:  87% |#####################################      | emitting double-array:  88% |#####################################      | emitting double-array:  89% |######################################     | emitting double-array:  90% |######################################     | emitting double-array:  91% |#######################################    | emitting double-array:  92% |#######################################    | emitting double-array:  93% |#######################################    | emitting double-array:  94% |########################################   | emitting double-array:  95% |########################################   | emitting double-array:  96% |#########################################  | emitting double-array:  97% |#########################################  | emitting double-array:  98% |########################################## | emitting double-array:  99% |########################################## | emitting double-array: 100% |###########################################| 
+reading /usr/share/mecab/dic/ipadic/matrix.def ... 1316x1316
+emitting matrix      :   0% |                                           | emitting matrix      :   1% |                                           | emitting matrix      :   2% |                                           | emitting matrix      :   3% |#                                          | emitting matrix      :   4% |#                                          | emitting matrix      :   5% |##                                         | emitting matrix      :   6% |##                                         | emitting matrix      :   7% |###                                        | emitting matrix      :   8% |###                                        | emitting matrix      :   9% |###                                        | emitting matrix      :  10% |####                                       | emitting matrix      :  11% |####                                       | emitting matrix      :  12% |#####                                      | emitting matrix      :  13% |#####                                      | emitting matrix      :  14% |######                                     | emitting matrix      :  15% |######                                     | emitting matrix      :  16% |######                                     | emitting matrix      :  17% |#######                                    | emitting matrix      :  18% |#######                                    | emitting matrix      :  19% |########                                   | emitting matrix      :  20% |########                                   | emitting matrix      :  21% |#########                                  | emitting matrix      :  22% |#########                                  | emitting matrix      :  23% |#########                                  | emitting matrix      :  24% |##########                                 | emitting matrix      :  25% |##########                                 | emitting matrix      :  26% |###########                                | emitting matrix      :  27% |###########                                | emitting matrix      :  28% |############                               | emitting matrix      :  29% |############                               | emitting matrix      :  30% |############                               | emitting matrix      :  31% |#############                              | emitting matrix      :  32% |#############                              | emitting matrix      :  33% |##############                             | emitting matrix      :  34% |##############                             | emitting matrix      :  35% |###############                            | emitting matrix      :  36% |###############                            | emitting matrix      :  37% |###############                            | emitting matrix      :  38% |################                           | emitting matrix      :  39% |################                           | emitting matrix      :  40% |#################                          | emitting matrix      :  41% |#################                          | emitting matrix      :  42% |##################                         | emitting matrix      :  43% |##################                         | emitting matrix      :  44% |##################                         | emitting matrix      :  45% |###################                        | emitting matrix      :  46% |###################                        | emitting matrix      :  47% |####################                       | emitting matrix      :  48% |####################                       | emitting matrix      :  49% |#####################                      | emitting matrix      :  50% |#####################                      | emitting matrix      :  51% |#####################                      | emitting matrix      :  52% |######################                     | emitting matrix      :  53% |######################                     | emitting matrix      :  54% |#######################                    | emitting matrix      :  55% |#######################                    | emitting matrix      :  56% |########################                   | emitting matrix      :  57% |########################                   | emitting matrix      :  58% |########################                   | emitting matrix      :  59% |#########################                  | emitting matrix      :  60% |#########################                  | emitting matrix      :  61% |##########################                 | emitting matrix      :  62% |##########################                 | emitting matrix      :  63% |###########################                | emitting matrix      :  64% |###########################                | emitting matrix      :  65% |###########################                | emitting matrix      :  66% |############################               | emitting matrix      :  67% |############################               | emitting matrix      :  68% |#############################              | emitting matrix      :  69% |#############################              | emitting matrix      :  70% |##############################             | emitting matrix      :  71% |##############################             | emitting matrix      :  72% |##############################             | emitting matrix      :  73% |###############################            | emitting matrix      :  74% |###############################            | emitting matrix      :  75% |################################           | emitting matrix      :  76% |################################           | emitting matrix      :  77% |#################################          | emitting matrix      :  78% |#################################          | emitting matrix      :  79% |#################################          | emitting matrix      :  80% |##################################         | emitting matrix      :  81% |##################################         | emitting matrix      :  82% |###################################        | emitting matrix      :  83% |###################################        | emitting matrix      :  84% |####################################       | emitting matrix      :  85% |####################################       | emitting matrix      :  86% |####################################       | emitting matrix      :  87% |#####################################      | emitting matrix      :  88% |#####################################      | emitting matrix      :  89% |######################################     | emitting matrix      :  90% |######################################     | emitting matrix      :  91% |#######################################    | emitting matrix      :  92% |#######################################    | emitting matrix      :  93% |#######################################    | emitting matrix      :  94% |########################################   | emitting matrix      :  95% |########################################   | emitting matrix      :  96% |#########################################  | emitting matrix      :  97% |#########################################  | emitting matrix      :  98% |########################################## | emitting matrix      :  99% |########################################## | emitting matrix      : 100% |###########################################| 
+
+done!
+update-alternatives: using /var/lib/mecab/dic/ipadic to provide /var/lib/mecab/dic/debian (mecab-dictionary) in auto mode
+Setting up libgbm1:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up python3.12-venv (3.12.3-1ubuntu0.17) ...
+Setting up nginx (1.24.0-2ubuntu7.21) ...
+ * Upgrading binary nginx       [80G [74G[ OK ]
+Setting up php8.4-mbstring (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/mbstring.ini with new version
+Setting up libgl1-mesa-dri:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up php8.4-mysql (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/mysqlnd.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/mysqli.ini with new version
+
+Creating config file /etc/php/8.4/mods-available/pdo_mysql.ini with new version
+Setting up python3-venv (3.12.3-0ubuntu2.1) ...
+Setting up php8.4-zip (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/mods-available/zip.ini with new version
+Setting up mecab-ipadic-utf8 (2.7.0-20070801+main-3) ...
+Compiling IPA dictionary for Mecab.  This takes long time...
+reading /usr/share/mecab/dic/ipadic/unk.def ... 40
+emitting double-array:   9% |###                                        | emitting double-array:  18% |#######                                    | emitting double-array:  27% |###########                                | emitting double-array:  36% |###############                            | emitting double-array:  45% |###################                        | emitting double-array:  54% |#######################                    | emitting double-array:  63% |###########################                | emitting double-array:  72% |###############################            | emitting double-array:  81% |###################################        | emitting double-array:  90% |#######################################    | emitting double-array: 100% |###########################################| 
+/usr/share/mecab/dic/ipadic/model.def is not found. skipped.
+reading /usr/share/mecab/dic/ipadic/Noun.demonst.csv ... 120
+reading /usr/share/mecab/dic/ipadic/Filler.csv ... 19
+reading /usr/share/mecab/dic/ipadic/Adj.csv ... 27210
+reading /usr/share/mecab/dic/ipadic/Prefix.csv ... 221
+reading /usr/share/mecab/dic/ipadic/Noun.nai.csv ... 42
+reading /usr/share/mecab/dic/ipadic/Verb.csv ... 130750
+reading /usr/share/mecab/dic/ipadic/Noun.verbal.csv ... 12146
+reading /usr/share/mecab/dic/ipadic/Adnominal.csv ... 135
+reading /usr/share/mecab/dic/ipadic/Others.csv ... 2
+reading /usr/share/mecab/dic/ipadic/Noun.number.csv ... 42
+reading /usr/share/mecab/dic/ipadic/Noun.place.csv ... 72999
+reading /usr/share/mecab/dic/ipadic/Noun.adjv.csv ... 3328
+reading /usr/share/mecab/dic/ipadic/Noun.proper.csv ... 27328
+reading /usr/share/mecab/dic/ipadic/Noun.name.csv ... 34202
+reading /usr/share/mecab/dic/ipadic/Interjection.csv ... 252
+reading /usr/share/mecab/dic/ipadic/Noun.adverbal.csv ... 795
+reading /usr/share/mecab/dic/ipadic/Noun.others.csv ... 151
+reading /usr/share/mecab/dic/ipadic/Symbol.csv ... 208
+reading /usr/share/mecab/dic/ipadic/Postp-col.csv ... 91
+reading /usr/share/mecab/dic/ipadic/Noun.org.csv ... 16668
+reading /usr/share/mecab/dic/ipadic/Conjunction.csv ... 171
+reading /usr/share/mecab/dic/ipadic/Suffix.csv ... 1393
+reading /usr/share/mecab/dic/ipadic/Postp.csv ... 146
+reading /usr/share/mecab/dic/ipadic/Auxil.csv ... 199
+reading /usr/share/mecab/dic/ipadic/Noun.csv ... 60477
+reading /usr/share/mecab/dic/ipadic/Adverb.csv ... 3032
+emitting double-array:   0% |                                           | emitting double-array:   1% |                                           | emitting double-array:   2% |                                           | emitting double-array:   3% |#                                          | emitting double-array:   4% |#                                          | emitting double-array:   5% |##                                         | emitting double-array:   6% |##                                         | emitting double-array:   7% |###                                        | emitting double-array:   8% |###                                        | emitting double-array:   9% |###                                        | emitting double-array:  10% |####                                       | emitting double-array:  11% |####                                       | emitting double-array:  12% |#####                                      | emitting double-array:  13% |#####                                      | emitting double-array:  14% |######                                     | emitting double-array:  15% |######                                     | emitting double-array:  16% |######                                     | emitting double-array:  17% |#######                                    | emitting double-array:  18% |#######                                    | emitting double-array:  19% |########                                   | emitting double-array:  20% |########                                   | emitting double-array:  21% |#########                                  | emitting double-array:  22% |#########                                  | emitting double-array:  23% |#########                                  | emitting double-array:  24% |##########                                 | emitting double-array:  25% |##########                                 | emitting double-array:  26% |###########                                | emitting double-array:  27% |###########                                | emitting double-array:  28% |############                               | emitting double-array:  29% |############                               | emitting double-array:  30% |############                               | emitting double-array:  31% |#############                              | emitting double-array:  32% |#############                              | emitting double-array:  33% |##############                             | emitting double-array:  34% |##############                             | emitting double-array:  35% |###############                            | emitting double-array:  36% |###############                            | emitting double-array:  37% |###############                            | emitting double-array:  38% |################                           | emitting double-array:  39% |################                           | emitting double-array:  40% |#################                          | emitting double-array:  41% |#################                          | emitting double-array:  42% |##################                         | emitting double-array:  43% |##################                         | emitting double-array:  44% |##################                         | emitting double-array:  45% |###################                        | emitting double-array:  46% |###################                        | emitting double-array:  47% |####################                       | emitting double-array:  48% |####################                       | emitting double-array:  49% |#####################                      | emitting double-array:  50% |#####################                      | emitting double-array:  51% |#####################                      | emitting double-array:  52% |######################                     | emitting double-array:  53% |######################                     | emitting double-array:  54% |#######################                    | emitting double-array:  55% |#######################                    | emitting double-array:  56% |########################                   | emitting double-array:  57% |########################                   | emitting double-array:  58% |########################                   | emitting double-array:  59% |#########################                  | emitting double-array:  60% |#########################                  | emitting double-array:  61% |##########################                 | emitting double-array:  62% |##########################                 | emitting double-array:  63% |###########################                | emitting double-array:  64% |###########################                | emitting double-array:  65% |###########################                | emitting double-array:  66% |############################               | emitting double-array:  67% |############################               | emitting double-array:  68% |#############################              | emitting double-array:  69% |#############################              | emitting double-array:  70% |##############################             | emitting double-array:  71% |##############################             | emitting double-array:  72% |##############################             | emitting double-array:  73% |###############################            | emitting double-array:  74% |###############################            | emitting double-array:  75% |################################           | emitting double-array:  76% |################################           | emitting double-array:  77% |#################################          | emitting double-array:  78% |#################################          | emitting double-array:  79% |#################################          | emitting double-array:  80% |##################################         | emitting double-array:  81% |##################################         | emitting double-array:  82% |###################################        | emitting double-array:  83% |###################################        | emitting double-array:  84% |####################################       | emitting double-array:  85% |####################################       | emitting double-array:  86% |####################################       | emitting double-array:  87% |#####################################      | emitting double-array:  88% |#####################################      | emitting double-array:  89% |######################################     | emitting double-array:  90% |######################################     | emitting double-array:  91% |#######################################    | emitting double-array:  92% |#######################################    | emitting double-array:  93% |#######################################    | emitting double-array:  94% |########################################   | emitting double-array:  95% |########################################   | emitting double-array:  96% |#########################################  | emitting double-array:  97% |#########################################  | emitting double-array:  98% |########################################## | emitting double-array:  99% |########################################## | emitting double-array: 100% |###########################################| 
+reading /usr/share/mecab/dic/ipadic/matrix.def ... 1316x1316
+emitting matrix      :   0% |                                           | emitting matrix      :   1% |                                           | emitting matrix      :   2% |                                           | emitting matrix      :   3% |#                                          | emitting matrix      :   4% |#                                          | emitting matrix      :   5% |##                                         | emitting matrix      :   6% |##                                         | emitting matrix      :   7% |###                                        | emitting matrix      :   8% |###                                        | emitting matrix      :   9% |###                                        | emitting matrix      :  10% |####                                       | emitting matrix      :  11% |####                                       | emitting matrix      :  12% |#####                                      | emitting matrix      :  13% |#####                                      | emitting matrix      :  14% |######                                     | emitting matrix      :  15% |######                                     | emitting matrix      :  16% |######                                     | emitting matrix      :  17% |#######                                    | emitting matrix      :  18% |#######                                    | emitting matrix      :  19% |########                                   | emitting matrix      :  20% |########                                   | emitting matrix      :  21% |#########                                  | emitting matrix      :  22% |#########                                  | emitting matrix      :  23% |#########                                  | emitting matrix      :  24% |##########                                 | emitting matrix      :  25% |##########                                 | emitting matrix      :  26% |###########                                | emitting matrix      :  27% |###########                                | emitting matrix      :  28% |############                               | emitting matrix      :  29% |############                               | emitting matrix      :  30% |############                               | emitting matrix      :  31% |#############                              | emitting matrix      :  32% |#############                              | emitting matrix      :  33% |##############                             | emitting matrix      :  34% |##############                             | emitting matrix      :  35% |###############                            | emitting matrix      :  36% |###############                            | emitting matrix      :  37% |###############                            | emitting matrix      :  38% |################                           | emitting matrix      :  39% |################                           | emitting matrix      :  40% |#################                          | emitting matrix      :  41% |#################                          | emitting matrix      :  42% |##################                         | emitting matrix      :  43% |##################                         | emitting matrix      :  44% |##################                         | emitting matrix      :  45% |###################                        | emitting matrix      :  46% |###################                        | emitting matrix      :  47% |####################                       | emitting matrix      :  48% |####################                       | emitting matrix      :  49% |#####################                      | emitting matrix      :  50% |#####################                      | emitting matrix      :  51% |#####################                      | emitting matrix      :  52% |######################                     | emitting matrix      :  53% |######################                     | emitting matrix      :  54% |#######################                    | emitting matrix      :  55% |#######################                    | emitting matrix      :  56% |########################                   | emitting matrix      :  57% |########################                   | emitting matrix      :  58% |########################                   | emitting matrix      :  59% |#########################                  | emitting matrix      :  60% |#########################                  | emitting matrix      :  61% |##########################                 | emitting matrix      :  62% |##########################                 | emitting matrix      :  63% |###########################                | emitting matrix      :  64% |###########################                | emitting matrix      :  65% |###########################                | emitting matrix      :  66% |############################               | emitting matrix      :  67% |############################               | emitting matrix      :  68% |#############################              | emitting matrix      :  69% |#############################              | emitting matrix      :  70% |##############################             | emitting matrix      :  71% |##############################             | emitting matrix      :  72% |##############################             | emitting matrix      :  73% |###############################            | emitting matrix      :  74% |###############################            | emitting matrix      :  75% |################################           | emitting matrix      :  76% |################################           | emitting matrix      :  77% |#################################          | emitting matrix      :  78% |#################################          | emitting matrix      :  79% |#################################          | emitting matrix      :  80% |##################################         | emitting matrix      :  81% |##################################         | emitting matrix      :  82% |###################################        | emitting matrix      :  83% |###################################        | emitting matrix      :  84% |####################################       | emitting matrix      :  85% |####################################       | emitting matrix      :  86% |####################################       | emitting matrix      :  87% |#####################################      | emitting matrix      :  88% |#####################################      | emitting matrix      :  89% |######################################     | emitting matrix      :  90% |######################################     | emitting matrix      :  91% |#######################################    | emitting matrix      :  92% |#######################################    | emitting matrix      :  93% |#######################################    | emitting matrix      :  94% |########################################   | emitting matrix      :  95% |########################################   | emitting matrix      :  96% |#########################################  | emitting matrix      :  97% |#########################################  | emitting matrix      :  98% |########################################## | emitting matrix      :  99% |########################################## | emitting matrix      : 100% |###########################################| 
+
+done!
+update-alternatives: using /var/lib/mecab/dic/ipadic-utf8 to provide /var/lib/mecab/dic/debian (mecab-dictionary) in auto mode
+Setting up libhtml-parser-perl:amd64 (3.81-1ubuntu0.1) ...
+Setting up libhttp-message-perl (6.45-1ubuntu1) ...
+Setting up mysql-server (8.0.46-0ubuntu0.24.04.5) ...
+Setting up php8.4-cli (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+update-alternatives: using /usr/bin/php8.4 to provide /usr/bin/php (php) in auto mode
+update-alternatives: using /usr/bin/phar8.4 to provide /usr/bin/phar (phar) in auto mode
+update-alternatives: using /usr/bin/phar.phar8.4 to provide /usr/bin/phar.phar (phar.phar) in auto mode
+
+Creating config file /etc/php/8.4/cli/php.ini with new version
+Setting up libglx-mesa0:amd64 (25.2.8-0ubuntu0.24.04.5) ...
+Setting up libglx0:amd64 (1.7.0-1build1) ...
+Setting up libcgi-pm-perl (4.63-1) ...
+Setting up libhtml-template-perl (2.97-2) ...
+Setting up libgl1:amd64 (1.7.0-1build1) ...
+Setting up php8.4-fpm (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Creating config file /etc/php/8.4/fpm/php.ini with new version
+Created symlink /etc/systemd/system/multi-user.target.wants/php8.4-fpm.service → /usr/lib/systemd/system/php8.4-fpm.service.
+Setting up libcgi-fast-perl (1:2.17-1) ...
+Processing triggers for ufw (0.36.2-6) ...
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.12) ...
+Processing triggers for php8.4-cli (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+Processing triggers for php8.4-fpm (8.4.28-2+ubuntu24.04.1+deb.sury.org+1) ...
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Synchronizing state of mysql.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable mysql
+[install] App files copied to /var/www/iqarchive.
+[install] OCR installed.
+[accounts] Created group 'iqarchive'.
+[accounts] Created user 'iqarchive'.
+[accounts] Done: permissions set and tested on /var/www/iqarchive.
+[config] Created /etc/iqarchive/iqarchive.conf.
+[config] Made a new APP_KEY.
+[config] Wrote /var/www/iqarchive/.env for http://192.168.56.101.
+
+   INFO  Discovering packages.  
+
+  inertiajs/inertia-laravel ................................................................................................................... DONE
+  laravel/socialite ........................................................................................................................... DONE
+  laravel/tinker .............................................................................................................................. DONE
+  nesbot/carbon ............................................................................................................................... DONE
+  nunomaduro/termwind ......................................................................................................................... DONE
+
+
+   INFO  Configuration cache cleared successfully.  
+
+[config] Done: configuration is ready.
+[db-seed] Database and database user are ready.
+
+   INFO  Preparing database.  
+
+  Creating migration table ............................................................................................................ 38.08ms DONE
+
+   INFO  Running migrations.  
+
+  0001_01_01_000000_create_users_table ............................................................................................... 223.16ms DONE
+  0001_01_01_000001_create_cache_table ............................................................................................... 120.41ms DONE
+  0001_01_01_000002_create_jobs_table ................................................................................................ 193.72ms DONE
+  2026_09_20_000001_create_colleges_table ............................................................................................. 59.31ms DONE
+  2026_09_20_000002_create_programs_table ............................................................................................ 147.76ms DONE
+  2026_09_20_000003_add_iqarchive_fields_to_users_table .............................................................................. 418.48ms DONE
+  2026_09_20_000004_create_roles_table ................................................................................................ 52.68ms DONE
+  2026_09_20_000005_create_user_roles_table .......................................................................................... 228.79ms DONE
+  2026_09_20_000006_create_audit_logs_table .......................................................................................... 214.38ms DONE
+  2026_09_20_000007_create_notifications_table ....................................................................................... 115.14ms DONE
+  2026_09_20_000008_create_instruments_table .......................................................................................... 49.94ms DONE
+  2026_09_20_000009_create_instrument_areas_table .................................................................................... 132.36ms DONE
+  2026_09_20_000010_create_instrument_parameters_table ............................................................................... 123.93ms DONE
+  2026_09_20_000011_create_instrument_criteria_table ................................................................................. 116.93ms DONE
+  2026_09_20_000012_create_task_forces_table ......................................................................................... 212.47ms DONE
+  2026_09_20_000013_create_task_force_members_table .................................................................................. 310.01ms DONE
+  2026_09_20_000014_create_accreditations_table ...................................................................................... 229.12ms DONE
+  2026_09_20_000015_create_accreditation_stage_histories_table ....................................................................... 320.18ms DONE
+  2026_09_20_000016_create_compliance_requirements_table ............................................................................. 242.33ms DONE
+  2026_09_20_000017_create_compliance_comments_table ................................................................................. 224.43ms DONE
+  2026_09_20_000018_create_document_categories_table .................................................................................. 41.04ms DONE
+  2026_09_20_000019_create_documents_table ........................................................................................... 507.04ms DONE
+  2026_09_20_000020_create_accreditation_document_links_table ........................................................................ 248.48ms DONE
+  2026_09_20_000021_create_ocr_results_table ......................................................................................... 303.49ms DONE
+  2026_09_20_000022_create_document_reviews_table .................................................................................... 299.87ms DONE
+  2026_09_25_000001_add_campus_and_logo_to_colleges_table ............................................................................ 167.67ms DONE
+  2026_09_29_175338_add_icon_to_document_categories_table ............................................................................. 63.98ms DONE
+  2026_09_30_000001_add_criterion_and_external_url_to_documents_table ...................................................................... 1s DONE
+  2026_10_07_104019_add_archived_at_to_documents_table ............................................................................... 157.65ms DONE
+  2026_10_09_000001_create_accreditation_results_table ............................................................................... 728.83ms DONE
+  2026_10_09_100001_add_created_by_to_document_categories_table ...................................................................... 247.84ms DONE
+  2026_10_09_100002_create_office_categories_table ................................................................................... 269.44ms DONE
+  2026_10_09_100003_add_office_category_id_to_documents_table ........................................................................ 244.39ms DONE
+  2026_10_10_000001_add_program_and_pending_status_to_users_table .................................................................... 351.55ms DONE
+  2026_10_10_000002_add_sort_order_to_roles_table ..................................................................................... 71.96ms DONE
+  2026_10_10_000003_add_is_primary_to_user_roles_table ................................................................................ 72.67ms DONE
+  2026_10_10_000004_make_users_name_nullable ......................................................................................... 124.93ms DONE
+  2026_10_10_000005_keep_office_categories_when_creator_is_deleted ................................................................... 509.77ms DONE
+  2026_10_11_000001_add_contact_number_to_users_table ................................................................................ 231.83ms DONE
+  2026_10_12_000001_harden_audit_logs_table .......................................................................................... 736.14ms DONE
+  2026_10_12_000002_create_system_settings_table ..................................................................................... 356.21ms DONE
+  2026_10_13_000001_add_builder_fields_to_instrument_tables ................................................................................ 2s DONE
+  2026_10_13_000002_rename_retired_at_to_archived_at_on_instrument_tables ............................................................ 182.64ms DONE
+  2026_10_13_000003_create_self_survey_tables .............................................................................................. 3s DONE
+  2026_10_14_000001_reshape_accreditations_for_the_pipeline ................................................................................ 1s DONE
+  2026_10_14_000002_split_graduate_instrument_type_and_add_program_degree_level ............................................................ 1s DONE
+  2026_10_14_000003_create_accreditation_memos_table ....................................................................................... 1s DONE
+  2026_10_15_000001_rebuild_task_force_tables .............................................................................................. 2s DONE
+  2026_10_15_000002_add_messenger_link ............................................................................................... 811.55ms DONE
+  2026_10_15_000003_add_pending_changes_to_task_force_members .............................................................................. 1s DONE
+  2026_10_16_000001_add_program_instrument_copies .......................................................................................... 6s DONE
+  2026_10_17_000001_create_program_copcs_table ............................................................................................. 1s DONE
+  2026_10_17_000002_rebuild_accreditation_results_tables ................................................................................... 4s DONE
+  2026_10_23_000001_add_lapse_to_programs_table ............................................................................................ 1s DONE
+  2026_10_24_000001_rename_not_yet_surveyed_level_to_not_yet_accreditable .............................................................. 0.37ms DONE
+  2026_10_24_000002_revisits_keep_every_area_and_work_out_the_grand_mean ............................................................. 494.10ms DONE
+  2026_10_24_000003_add_follow_up_decisions_to_accreditation_results ....................................................................... 1s DONE
+  2026_10_25_000001_add_form_to_instruments_table .................................................................................... 279.27ms DONE
+  2026_10_25_000002_add_is_required_to_instrument_areas_table ........................................................................ 230.30ms DONE
+  2026_10_25_000003_add_template_url_to_instrument_areas_table ....................................................................... 221.27ms DONE
+  2026_10_25_000004_add_is_picked_to_instrument_areas_table .......................................................................... 337.05ms DONE
+  2026_10_26_000001_add_area_profiles_to_documents_and_instrument_areas .................................................................... 1s DONE
+  2026_10_26_000002_add_is_reiterated_to_accreditation_result_areas .................................................................. 159.77ms DONE
+  2026_10_27_000001_create_monitoring_reminders_table ................................................................................ 802.84ms DONE
+  2026_10_27_000002_add_import_fields_to_accreditation_results_table ....................................................................... 1s DONE
+  2026_10_28_000001_create_document_requests_tables ........................................................................................ 3s DONE
+  2026_10_30_000001_add_unread_index_to_notifications_table ........................................................................... 95.99ms DONE
+  2026_10_30_000002_add_email_settings ............................................................................................... 300.57ms DONE
+  2026_10_31_000001_rebuild_ocr_results_table .............................................................................................. 2s DONE
+  2026_10_31_000002_add_pages_read_to_ocr_results_table .............................................................................. 285.72ms DONE
+  2026_11_01_101902_add_external_url_to_program_copcs_table .......................................................................... 300.27ms DONE
+  2026_11_02_000001_add_phase_2_self_survey ................................................................................................ 1s DONE
+  2026_11_02_000002_clear_outdated_narrative_profile_links ............................................................................. 1.94ms DONE
+  2026_11_02_112745_create_instrument_edit_snapshots_table ........................................................................... 600.86ms DONE
+  2026_11_02_130000_add_archived_at_to_instruments_table ............................................................................. 289.78ms DONE
+  2026_11_03_000001_add_step_4_workspace_schema ............................................................................................ 6s DONE
+  2026_11_03_000002_create_mock_accreditation_tables ....................................................................................... 5s DONE
+  2026_11_03_000003_create_accreditation_external_accreditors_table ........................................................................ 1s DONE
+  2026_11_03_000004_add_accreditation_id_to_accreditation_results_table .............................................................. 992.67ms DONE
+  2026_11_03_000005_add_mock_ended_at_to_accreditations_table .............................................................................. 1s DONE
+  2026_11_03_000006_one_self_survey_per_accreditation_and_detach_old_evidence ........................................................ 120.26ms DONE
+  2026_11_04_000001_add_stopped_status_to_ocr_results_table ........................................................................... 25.93ms DONE
+  2026_11_06_165845_create_reminder_runs_table ....................................................................................... 134.90ms DONE
+  2026_11_07_000001_add_area_rename_to_instrument_areas .................................................................................... 1s DONE
+  2026_11_07_000002_add_survey_visit_access_and_accreditor_roles ........................................................................... 2s DONE
+  2026_11_07_000003_update_external_accreditor_roles .................................................................................. 34.42ms DONE
+  2026_11_08_000001_drop_mock_ended_columns_from_accreditations_table ................................................................ 765.79ms DONE
+  2026_11_09_000001_rename_self_survey_submit_to_marked_done ............................................................................... 1s DONE
+  2026_11_10_000001_keep_one_role_per_user ........................................................................................... 256.64ms DONE
+  2026_11_10_000002_rename_college_head_role_to_dean ................................................................................... 0.36ms DONE
+  2026_11_10_000003_add_done_to_mock_comments .............................................................................................. 1s DONE
+  2026_11_10_133049_add_compliance_action_id_to_documents_table ...................................................................... 784.53ms DONE
+  2026_11_10_140001_drop_external_accreditor_roles ................................................................................... 382.54ms DONE
+  2026_11_10_140002_create_sign_in_links_table ....................................................................................... 416.05ms DONE
+  2026_11_12_000001_rename_dean_role_to_dean_director .................................................................................. 0.34ms DONE
+  2026_11_13_000001_rename_dean_role_to_college_dean_director .......................................................................... 0.50ms DONE
+  2026_11_13_000002_switch_bundled_college_logos_to_webp ............................................................................... 0.60ms DONE
+  2026_11_14_000001_create_institutional_accreditation_tables ............................................................................. 11s DONE
+  2026_11_14_000002_create_campuses_table .................................................................................................. 1s DONE
+  2026_11_14_000003_add_campus_to_institutional_tables ..................................................................................... 1s DONE
+  2026_11_14_000004_create_institutional_results_table ..................................................................................... 1s DONE
+  2026_11_14_000005_create_institutional_reminders_table ............................................................................. 468.78ms DONE
+  2026_11_16_000001_create_institutions_table .............................................................................................. 2s DONE
+  2026_11_17_000001_add_best_practices_to_institutional_self_surveys ................................................................. 202.72ms DONE
+  2026_11_17_000001_add_is_general_to_accreditation_result_areas ..................................................................... 185.48ms DONE
+  2026_11_17_000002_add_soft_deletes_to_program_copcs_table ................................................................................ 1s DONE
+  2026_11_17_000002_create_institutional_compliance_entries_table .......................................................................... 2s DONE
+  2026_11_17_000003_add_phase_out_to_programs_table ........................................................................................ 1s DONE
+  2026_11_17_000003_rename_institutional_team_to_task_force .......................................................................... 198.60ms DONE
+  2026_11_17_000004_add_survey_visit_access_to_institutional_accreditations ................................................................ 1s DONE
+  2026_11_18_093425_add_file_removed_at_to_documents_and_ocr_results ................................................................. 665.45ms DONE
+  2026_11_18_180024_restore_colleges_campus_name ....................................................................................... 1.02ms DONE
+  2026_11_19_000001_reshape_institutional_accreditation_pipeline ........................................................................... 5s DONE
+  2026_11_19_000002_create_institutional_notices_table ............................................................................... 646.77ms DONE
+  2026_11_19_000003_add_kind_to_institutional_notices_table .......................................................................... 307.48ms DONE
+  2026_11_20_000001_create_institutional_result_files_table ................................................................................ 1s DONE
+  2026_11_20_000002_add_area_weights_to_institutional_results_table .................................................................. 268.95ms DONE
+  2026_11_20_000003_make_institutional_results_belong_to_institutions ...................................................................... 2s DONE
+  2026_11_21_000001_add_revisit_to_institutional_results_outcome ..................................................................... 322.11ms DONE
+  2026_11_21_000002_add_timeliness_to_institutional_results_table .................................................................... 532.13ms DONE
+  2026_11_21_000003_add_complying_to_institutional_accreditations_pipeline ................................................................. 2s DONE
+  2026_11_23_000001_let_ocr_results_belong_to_institutions ................................................................................. 2s DONE
+  2026_11_25_000001_add_kind_to_institutional_recommendations ........................................................................ 263.48ms DONE
+
+[db-seed] Loading starting data. This can take a few minutes.
+
+   INFO  Seeding database.  
+
+  Database\Seeders\CollegeSeeder ........................................................................................................... RUNNING  
+  Database\Seeders\CollegeSeeder ....................................................................................................... 583 ms DONE  
+
+  Database\Seeders\ProgramSeeder ........................................................................................................... RUNNING  
+  Database\Seeders\ProgramSeeder ..................................................................................................... 1,924 ms DONE  
+
+  Database\Seeders\RoleSeeder .............................................................................................................. RUNNING  
+  Database\Seeders\RoleSeeder ........................................................................................................... 82 ms DONE  
+
+  Database\Seeders\AaccupMasterInstrumentSeeder ............................................................................................ RUNNING  
+  Database\Seeders\AaccupMasterInstrumentSeeder ........................................................................................ 320 ms DONE  
+
+  Database\Seeders\AaccupGradEdMasterInstrumentSeeder ...................................................................................... RUNNING  
+  Database\Seeders\AaccupGradEdMasterInstrumentSeeder .................................................................................. 414 ms DONE  
+
+  Database\Seeders\AaccupGradTeacherEdMasterInstrumentSeeder ............................................................................... RUNNING  
+  Database\Seeders\AaccupGradTeacherEdMasterInstrumentSeeder ........................................................................... 382 ms DONE  
+
+  Database\Seeders\AaccupInstitutionalMasterInstrumentSeeder ............................................................................... RUNNING  
+  Database\Seeders\AaccupInstitutionalMasterInstrumentSeeder ........................................................................... 245 ms DONE  
+
+  Database\Seeders\AaccupPhaseTwoMasterInstrumentSeeder .................................................................................... RUNNING  
+  Database\Seeders\AaccupPhaseTwoMasterInstrumentSeeder ................................................................................ 469 ms DONE  
+
+  Database\Seeders\AreaTemplateSeeder ...................................................................................................... RUNNING  
+  Database\Seeders\AreaTemplateSeeder .................................................................................................. 377 ms DONE  
+
+  Database\Seeders\CommonDocumentSeeder .................................................................................................... RUNNING  
+  Database\Seeders\CommonDocumentSeeder ................................................................................................ 105 ms DONE  
+
+  Database\Seeders\UserSeeder .............................................................................................................. RUNNING  
+  Database\Seeders\UserSeeder .......................................................................................................... 573 ms DONE  
+
+
+   INFO  Seeding database.  
+
+  Database\Seeders\DemoDataSeeder .......................................................................................................... RUNNING  
+  Database\Seeders\SampleCopcSeeder ........................................................................................................ RUNNING  
+Sample COPCs added for 7 programs.
+  Database\Seeders\SampleCopcSeeder .................................................................................................... 578 ms DONE  
+
+  Database\Seeders\SampleSurveyResultsSeeder ............................................................................................... RUNNING  
+Sample survey results: 417 results recorded.
+  Database\Seeders\SampleSurveyResultsSeeder ........................................................................................ 17,467 ms DONE  
+
+  Database\Seeders\SampleProgramCopcsSeeder ................................................................................................ RUNNING  
+Sample COPCs added for 120 programs.
+  Database\Seeders\SampleProgramCopcsSeeder .......................................................................................... 7,724 ms DONE  
+
+  Database\Seeders\SampleNeedsAttentionSeeder .............................................................................................. RUNNING  
+Needs attention: 2 follow_up results recorded.
+Needs attention: 2 revisit results recorded.
+Needs attention: 2 visits with no result added.
+  Database\Seeders\SampleNeedsAttentionSeeder .......................................................................................... 177 ms DONE  
+
+  Database\Seeders\SampleNursingPhaseTwoSeeder ............................................................................................. RUNNING  
+Added BSN (3rd Survey, Phase 2) at Preparing evidence, accreditation #3.
+Added MAN (Preliminary Survey) at Forming task force, accreditation #4.
+  Database\Seeders\SampleNursingPhaseTwoSeeder ......................................................................................... 826 ms DONE  
+
+  Database\Seeders\SampleSurveyLadderSeeder ................................................................................................ RUNNING  
+Added BSCHEM (1st Survey) at Preparing evidence, accreditation #5.
+Added BSMET (2nd Survey) at Preparing evidence, accreditation #6.
+Added BSCS (3rd Survey, Phase 1) at Preparing evidence, accreditation #7.
+Added MNE (3rd Survey, Phase 1) at Preparing evidence, accreditation #8.
+Added BSEE (4th Survey, Phase 1) at Preparing evidence, accreditation #9.
+Added BSME (4th Survey, Phase 2) at Preparing evidence, accreditation #10.
+Added BSCE (4th Survey, 1st Cycle) at Preparing evidence, accreditation #11.
+  Database\Seeders\SampleSurveyLadderSeeder ......................................................................................... 14,773 ms DONE  
+
+  Database\Seeders\SampleSentRemindersSeeder ............................................................................................... RUNNING  
+  Database\Seeders\SampleSentRemindersSeeder ........................................................................................... 392 ms DONE  
+
+  Database\Seeders\SampleReminderRunsSeeder ................................................................................................ RUNNING  
+  Database\Seeders\SampleReminderRunsSeeder ............................................................................................ 509 ms DONE  
+
+  Database\Seeders\SampleDocumentRequestsSeeder ............................................................................................ RUNNING  
+  Database\Seeders\SampleDocumentRequestsSeeder ...................................................................................... 1,187 ms DONE  
+
+  Database\Seeders\DemoDataSeeder ................................................................................................... 43,642 ms DONE  
+
+[db-seed] Starting data loaded.
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+Synchronizing state of mysql.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable mysql
+Synchronizing state of php8.4-fpm.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable php8.4-fpm
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+Created symlink /etc/systemd/system/multi-user.target.wants/iqarchive-queue.service → /etc/systemd/system/iqarchive-queue.service.
+Created symlink /etc/systemd/system/timers.target.wants/iqarchive-scheduler.timer → /etc/systemd/system/iqarchive-scheduler.timer.
+[install] Web server and background services are running.
+[install] PASS: IQArchive responds at http://192.168.56.101
+exit status 0

@@ -1,0 +1,142 @@
+.TH IQARCHIVE-TOOLKIT 8 "2026" "Group 6" "IQArchive Administration"
+.SH NAME
+iqarchive\-toolkit \- install, rebuild and remove the IQArchive server
+.SH SYNOPSIS
+.B sudo ./iqarchive\-install.sh
+[\-\-help | \-\-files\-only | \-\-web\-only]
+.br
+.B sudo ./iqarchive\-accounts.sh
+[\-\-help]
+.br
+.B sudo ./iqarchive\-config.sh
+[\-\-help]
+.br
+.B sudo ./iqarchive\-db\-seed.sh
+[\-\-help | \-\-export | \-\-restore FILE | \-\-reset] [\-\-yes]
+.br
+.B sudo ./iqarchive\-uninstall.sh
+[\-\-help | \-\-yes]
+.br
+.B sudo ./iqarchive\-rebuild.sh
+[\-\-help]
+.SH DESCRIPTION
+These scripts set up IQArchive, the document management and monitoring system 
+for Bicol University's Internal Quality Assurance Office, on Ubuntu Server 24.04. 
+The server administrator uses them to install, restore or
+remove IQArchive. Each script needs root and can run twice.
+Keep the six scripts in one folder.
+.PP
+Before you start, download the packages with
+.B apt\-get install \-\-download\-only
+and copy the application bundle to
+.IR /opt/iqarchive\-dist .
+.SH COMMANDS
+.TP
+.B iqarchive\-install.sh
+Checks disk space and memory, installs the missing packages, copies the
+application, runs the accounts, config and db\-seed scripts, sets up
+nginx, PHP\-FPM, the queue worker and the scheduler, and checks that the
+sign\-in page answers.
+.B \-\-files\-only
+stops after copying the files.
+.B \-\-web\-only
+only sets up the web server and services, then checks.
+.TP
+.B iqarchive\-accounts.sh
+Creates the
+.B iqarchive
+user and group if missing. The application code is read\-only to it.
+Only storage/ and bootstrap/cache/ are writable.
+.TP
+.B iqarchive\-config.sh
+Writes the application's .env file with mode 600. Creates the settings
+file with a random database password on the first run and keeps the
+application key afterwards.
+.TP
+.B iqarchive\-db\-seed.sh
+With no parameters, it creates the database and its user and loads starting data
+if there are no users.
+.B \-\-export
+saves the database and uploaded files into one compressed backup and
+checks it.
+.BI \-\-restore " FILE"
+replaces the data with a backup.
+.B \-\-reset
+erases the data and loads the starting data again. Restore and reset ask
+for
+.B yes
+unless
+.B \-\-yes
+is the last word.
+.TP
+.B iqarchive\-uninstall.sh
+Removes the services, web settings, database, application files, settings
+and service account. Packages, the bundle and backups are kept. Asks for
+.B yes
+unless
+.B \-\-yes
+is given.
+.TP
+.B iqarchive\-rebuild.sh
+Runs the other scripts in order on a blank server, then checks the health
+page, sign\-in page, demo sign\-in, queue worker and scheduler. Asks no
+questions and prints how long it took.
+.SH EXAMPLES
+Rebuild a blank server:
+.PP
+.B sudo ./iqarchive\-rebuild.sh
+.PP
+Make a backup, then restore it:
+.PP
+.B sudo ./iqarchive\-db\-seed.sh \-\-export
+.br
+.B sudo ./iqarchive\-db\-seed.sh \-\-restore /var/backups/iqarchive/FILE.tar.gz
+.SH FILES
+.TP
+.I /var/www/iqarchive
+The application. Its .env file holds its settings.
+.TP
+.I /var/www/IQA\-docs
+Source files that the db\-seed script loads.
+.TP
+.I /etc/iqarchive/iqarchive.conf
+Database password and optional address (APP_URL). Owned by root, mode 600.
+.TP
+.I /opt/iqarchive\-dist
+Application bundle and optional OCR packages (wheels/).
+.TP
+.I /var/backups/iqarchive
+Backups, readable only by root.
+.TP
+.I /var/www/iqarchive/storage/logs/laravel.log
+Application log.
+.TP
+.I /etc/nginx/sites\-available/iqarchive
+Web server site.
+.TP
+.I /etc/php/8.4/fpm/pool.d/iqarchive.conf
+PHP\-FPM pool that runs as iqarchive.
+.TP
+.I /etc/systemd/system/iqarchive\-*
+Queue worker, scheduler service and timer.
+.SH "EXIT STATUS"
+.TP
+.B 0
+Success.
+.TP
+.B 1
+A step or check failed, or you answered something other than yes.
+.TP
+.B 2
+Wrong option, not run as root, or a requirement is missing.
+.SH AUTHORS
+Group 6, BSIT 4A: Janice B. Barbacena, Janssen Carl M. Marfil,
+Vince Mathew O. Temajo, Carl Justine O. Tuazon, Cayla C. Villanueva.
+The group used AI tools. Each script header names them.
+.SH "SEE ALSO"
+.BR systemctl (1),
+.BR tar (1),
+.BR mysqldump (1),
+.BR nginx (8),
+.BR apt\-get (8),
+.BR useradd (8)

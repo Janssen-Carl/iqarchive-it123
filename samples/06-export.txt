@@ -1,0 +1,2 @@
+[db-seed] Backup saved and checked: /var/backups/iqarchive/iqarchive-20261127-020416.tar.gz
+exit status 0

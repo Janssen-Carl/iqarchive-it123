@@ -1,0 +1,7 @@
+[uninstall] Services removed.
+[uninstall] Web server settings removed.
+[uninstall] Database and database user removed.
+[uninstall] App files and settings removed.
+[uninstall] Removed user 'iqarchive'.
+[uninstall] PASS: IQArchive has been removed.
+exit status 0

@@ -1,0 +1,6 @@
+[db-seed] Database and database user are ready.
+
+   INFO  Nothing to migrate.  
+
+[db-seed] Restored from /var/backups/iqarchive/iqarchive-20261127-020416.tar.gz.
+exit status 0
